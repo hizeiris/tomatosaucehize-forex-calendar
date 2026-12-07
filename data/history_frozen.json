@@ -12515,7 +12515,7 @@
       "closed_pl": 0.0,
       "deposit_withdrawal": -0.59,
       "deposit": 0.0,
-      "withdrawal": 0.0,
+      "withdrawal": -0.59,
       "balance": -0.59,
       "equity": 0.0,
       "floating_pl": 0.0,
