@@ -1,6 +1,6 @@
 {
-  "frozen_date": "2026-12-15",
-  "record_count": 980,
+  "frozen_date": "2026-12-16",
+  "record_count": 981,
   "records": [
     {
       "broker": "Vantage",
@@ -12739,6 +12739,19 @@
       "withdrawal": 0.0,
       "balance": 1.88,
       "equity": 1.88,
+      "floating_pl": 0.0,
+      "statement_type": "daily"
+    },
+    {
+      "broker": "Hantec",
+      "account": "unknown",
+      "date": "2026-12-16",
+      "closed_pl": 0.0,
+      "deposit_withdrawal": 0.0,
+      "deposit": 0.0,
+      "withdrawal": 0.0,
+      "balance": 0.0,
+      "equity": 0.0,
       "floating_pl": 0.0,
       "statement_type": "daily"
     }
